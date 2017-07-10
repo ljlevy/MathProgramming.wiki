@@ -12,14 +12,14 @@ A first example that needs grahpical representation is based on Eratosthene siev
   The question is : Is Java or Javascript more accurate to develop this sieve with a graphic animation ?
   See [this link](http://mathwebs.com/ApprendreEnMaternelle/Exercices/Erathostene/java_ou_javascript.php) for more details
 
-* In Java, the implementation is based on awt and swing.
-  It is based on Jpanel and Jframe.
-  All circles, rectangles, grid, strings are drawn in a instance of grid class.
+* In Java, the implementation is based on awt and swing library.
+  It is based on Jpanel and Jframe class.
+  All circles, rectangles, grid, strings are drawn in an instance of grid class.
   No difficulty in threading as the animation uses a sleep duration in a loop.
-  The difficulty is only to know how the graphic layers are displayed in Java, to refresh the drawing using a repaint.
+  The difficulty is only to know how the graphic layers are displayed in Java, to refresh the drawing using a repaint call.
 
 * In javascript, all things are very simple using css and dynamic table cells/rows building.
   The difficulty is in the animation synchronization, as it is not possible to  wait for a while.
-  Events should be asynchronous using callbacks and closures (to pass parmeters).
+  Events should be asynchronous using callbacks and closures (to pass parameters).
 
    See demo here in Javascript : [Sieve demo in JavaScript](http://mathwebs.com/ApprendreEnMaternelle/Exercices/crible_Eratosthene.php)
