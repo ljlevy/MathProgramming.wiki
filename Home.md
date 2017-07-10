@@ -9,6 +9,9 @@ A first example that needs grahpical representation is based on Eratosthene siev
 
 ![Sieve](http://mathwebs.com/MathProgramming/MathJs/images/crible.jpg)
 
+  The question is : Is Java or Javascript more accurate to develop this sieve with a graphic animation ?
+  See [this link](http://mathwebs.com/ApprendreEnMaternelle/Exercices/Erathostene/java_ou_javascript.php) for more details
+
 * In Java, the implementation is based on awt and swing.
   It is based on Jpanel and Jframe.
   All circles, rectangles, grid, strings are drawn in a instance of grid class.
